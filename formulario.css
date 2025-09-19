@@ -1,0 +1,319 @@
+/* formulario.css - Estilos específicos para el formulario de contacto */
+
+/* ===== SECCIÓN DE CONTACTO ===== */
+.contact-section {
+    padding: 80px 0;
+    background: white;
+    position: relative;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: start;
+}
+
+/* ===== INFORMACIÓN DE CONTACTO ===== */
+.contact-info {
+    padding: 2rem;
+}
+
+.contact-info h3 {
+    color: #667eea;
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.contact-info p {
+    margin-bottom: 1.5rem;
+    color: #666;
+    line-height: 1.8;
+}
+
+.contact-info p strong {
+    color: #333;
+}
+
+/* ===== FORMULARIO DE CONTACTO ===== */
+.contact-form {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    padding: 2.5rem;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+/* ===== GRUPOS DE FORMULARIO ===== */
+.form-group {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+/* ===== INPUTS Y TEXTAREA ===== */
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: white;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+    transform: translateY(-2px);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* ===== FLOATING LABELS ===== */
+.floating-label {
+    position: absolute;
+    left: 15px;
+    top: 12px;
+    color: #999;
+    font-size: 1rem;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    background: white;
+    padding: 0 5px;
+    font-weight: normal;
+}
+
+/* Estados activos de floating labels */
+.form-group input:focus ~ .floating-label,
+.form-group textarea:focus ~ .floating-label,
+.form-group input:not(:placeholder-shown) ~ .floating-label,
+.form-group textarea:not(:placeholder-shown) ~ .floating-label {
+    top: -8px;
+    left: 12px;
+    font-size: 0.8rem;
+    color: #667eea;
+    font-weight: 500;
+}
+
+/* ===== BOTÓN DE ENVÍO ===== */
+.submit-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.submit-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+.submit-btn.sending {
+    background: #95a5a6;
+    cursor: not-allowed;
+}
+
+/* ===== ESTADOS DE VALIDACIÓN ===== */
+.form-group.error input,
+.form-group.error textarea {
+    border-color: #e74c3c;
+    animation: shake 0.5s ease-in-out;
+}
+
+.form-group.success input,
+.form-group.success textarea {
+    border-color: #27ae60;
+}
+
+.form-group.error .floating-label {
+    color: #e74c3c;
+}
+
+.form-group.success .floating-label {
+    color: #27ae60;
+}
+
+/* ===== MENSAJES DE ERROR ===== */
+.error-message {
+    color: #e74c3c;
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    display: none;
+    padding-left: 15px;
+}
+
+.form-group.error .error-message {
+    display: block;
+    animation: slideIn 0.3s ease;
+}
+
+/* ===== MENSAJE DE ÉXITO ===== */
+.success-message {
+    background: #d4edda;
+    color: #155724;
+    padding: 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    border: 1px solid #c3e6cb;
+    display: none;
+    text-align: center;
+}
+
+.success-message.show {
+    display: block;
+    animation: slideIn 0.5s ease;
+}
+
+/* ===== SPINNER DE CARGA ===== */
+.loading-spinner {
+    display: none;
+    width: 20px;
+    height: 20px;
+    border: 2px solid transparent;
+    border-top: 2px solid white;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+.submit-btn.sending .loading-spinner {
+    display: inline-block;
+}
+
+/* ===== ANIMACIONES ===== */
+@keyframes shake {
+    0%, 20%, 40%, 60%, 80% {
+        transform: translateX(0);
+    }
+    10%, 30%, 50%, 70%, 90% {
+        transform: translateX(-5px);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes spin {
+    0% { 
+        transform: rotate(0deg); 
+    }
+    100% { 
+        transform: rotate(360deg); 
+    }
+}
+
+/* ===== EFECTOS ADICIONALES ===== */
+.form-group input:focus + .floating-label,
+.form-group textarea:focus + .floating-label {
+    color: #667eea;
+}
+
+/* Efecto de enfoque mejorado */
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+/* ===== RESPONSIVE DESIGN PARA FORMULARIO ===== */
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .contact-form {
+        padding: 1.5rem;
+    }
+
+    .contact-info {
+        padding: 1rem;
+        order: 2;
+    }
+
+    .contact-form {
+        order: 1;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-form {
+        padding: 1rem;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        padding: 10px 12px;
+    }
+
+    .floating-label {
+        left: 12px;
+        top: 10px;
+    }
+
+    .form-group input:focus ~ .floating-label,
+    .form-group textarea:focus ~ .floating-label,
+    .form-group input:not(:placeholder-shown) ~ .floating-label,
+    .form-group textarea:not(:placeholder-shown) ~ .floating-label {
+        left: 10px;
+    }
+}
+
+/* ===== MEJORAS DE ACCESIBILIDAD ===== */
+.form-group input:invalid:not(:placeholder-shown) {
+    border-color: #ffc107;
+}
+
+.form-group input:valid:not(:placeholder-shown) {
+    border-color: #28a745;
+}
+
+/* Focus visible para navegación por teclado */
+.submit-btn:focus-visible {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+}
+
+.form-group input:focus-visible,
+.form-group textarea:focus-visible {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+}

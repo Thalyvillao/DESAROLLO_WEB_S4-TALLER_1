@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechSolutions - Innovación Tecnológica</title>
+    
+    <!-- Enlaces a archivos CSS externos -->
+    <link rel="stylesheet" href="estilos_generales.css">
+    <link rel="stylesheet" href="formulario.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <a href="#" class="logo">TechSolutions</a>
+                <nav>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección Hero/Presentación Principal -->
+        <section id="inicio" class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>Innovación Tecnológica para tu Empresa</h1>
+                    <p>Transformamos ideas en soluciones digitales que impulsan el crecimiento de tu empresa</p>
+                    <a href="#contacto" class="cta-button">Comenzar Proyecto</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Servicios -->
+        <section id="servicios" class="services">
+            <div class="container">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <div class="services-grid">
+                    <article class="service-card">
+                        <div class="service-icon">💻</div>
+                        <h3>Desarrollo Web</h3>
+                        <p>Creamos sitios web modernos, responsivos y optimizados para convertir visitantes en clientes.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">📱</div>
+                        <h3>Aplicaciones Móviles</h3>
+                        <p>Desarrollamos apps nativas e híbridas para iOS y Android con la mejor experiencia de usuario.</p>
+                    </article>
+                    <article class="service-card">
+                        <div class="service-icon">☁️</div>
+                        <h3>Soluciones Cloud</h3>
+                        <p>Migramos y optimizamos tu infraestructura en la nube para mayor eficiencia y escalabilidad.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Misión y Visión -->
+        <section id="nosotros" class="mission-vision">
+            <div class="container">
+                <h2 class="section-title">Nuestra Filosofía</h2>
+                <div class="mv-grid">
+                    <article class="mv-card">
+                        <h3>Misión</h3>
+                        <p>Brindar soluciones tecnológicas innovadoras y personalizadas que permitan a nuestros clientes alcanzar sus objetivos empresariales, utilizando las últimas tecnologías y mejores prácticas del mercado para crear productos digitales de alta calidad que generen valor real y sostenible.</p>
+                    </article>
+                    <article class="mv-card">
+                        <h3>Visión</h3>
+                        <p>Ser reconocidos como la empresa líder en transformación digital, siendo el socio tecnológico de confianza para empresas que buscan innovar y crecer en el mercado global, estableciendo nuevos estándares de excelencia en desarrollo de software y consultoría tecnológica.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Contacto -->
+        <section id="contacto" class="contact-section">
+            <div class="container">
+                <h2 class="section-title">Contáctanos</h2>
+                <div class="contact-container">
+                    <aside class="contact-info">
+                        <h3>¿Listo para comenzar tu proyecto?</h3>
+                        <p>Nos encantaría conocer más sobre tu empresa y cómo podemos ayudarte a alcanzar tus objetivos tecnológicos. Completa el formulario y te contactaremos dentro de las próximas 24 horas.</p>
+                        <p><strong>Teléfono:</strong> +593 99 123 4567</p>
+                        <p><strong>Email:</strong> info@techsolutions.com</p>
+                        <p><strong>Dirección:</strong> Guayaquil, Ecuador</p>
+                    </aside>
+                    
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="success-message" id="successMessage">
+                            ¡Mensaje enviado exitosamente! Te contactaremos pronto.
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="nombre" name="nombre" placeholder=" " required>
+                            <label class="floating-label" for="nombre">Nombre Completo</label>
+                            <div class="error-message">Por favor ingresa tu nombre completo</div>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder=" " required>
+                            <label class="floating-label" for="email">Correo Electrónico</label>
+                            <div class="error-message">Por favor ingresa un email válido</div>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea id="mensaje" name="mensaje" placeholder=" " required></textarea>
+                            <label class="floating-label" for="mensaje">Mensaje</label>
+                            <div class="error-message">Por favor ingresa tu mensaje</div>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span class="loading-spinner"></span>
+                            <span class="button-text">Enviar Mensaje</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 TechSolutions. Todos los derechos reservados.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook">📘</a>
+                    <a href="#" aria-label="Twitter">🐦</a>
+                    <a href="#" aria-label="LinkedIn">💼</a>
+                    <a href="#" aria-label="Instagram">📷</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enlace al archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
